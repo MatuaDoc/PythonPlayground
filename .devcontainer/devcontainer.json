@@ -1,5 +1,6 @@
 {
     "image": "mcr.microsoft.com/devcontainers/python:3.14-trixie",
+    "postCreateCommand": "python3 -m pip install pylint ruff mypy",
     "customizations": {
         "vscode": {
             "extensions": [
